@@ -2,7 +2,7 @@
 
 I'm Sergey Dadoyan, a researcher and scientific writer based in Calgary, Canada. I hold an M.Sc. in Biochemistry and Molecular Biology from the University of Calgary (2025).
 
-My graduate research focused on how the loss of the ING5 gene affects gene expression and embryonic development. I currently write research grant proposals for a computational biology and immunopeptidomics lab at the Arnie Charbonneau Cancer Institute.
+My graduate research focused on how the loss of the ING5 gene affects gene expression in mouse embryonic cells. I currently write research grant proposals for a computational biology and immunopeptidomics lab at the Arnie Charbonneau Cancer Institute.
 
 I'm also the first author of a [review article on the roles of ING4 and ING5 in cancer and development](https://doi.org/10.3389/fcell.2026.1850852), published in Frontiers in Cell and Developmental Biology (2026).
 
