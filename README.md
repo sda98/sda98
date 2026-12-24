@@ -1,15 +1,29 @@
 ## Hi, I'm Sergey 👋
-**Sergey Dadoyan, M.Sc. - Biochemistry and Molecular Biology (University of Calgary) (2025)**
 
-I'm a data analyst and bioinformatician who turns messy biological and clinical data into clear, decision-ready insights.
+I'm Sergey Dadoyan, a researcher and scientific writer based in Calgary, Canada. I hold an M.Sc. in Biochemistry and Molecular Biology from the University of Calgary (2025).
 
-Recently, I completed my M.Sc. at the University of Calgary, where I led the end-to-end analysis of data from 50+ biological samples across multiple experimental conditions in R, Python, and Linux. Currently, I'm developing new pipelines to analyze clinical and biological public datasets. For more information on what I'm currently working on and what scripts I'm using, please check my repositories.
+My graduate research focused on how the loss of the ING5 gene affects gene expression and embryonic development. I currently write research grant proposals for a computational biology and immunopeptidomics lab at the Arnie Charbonneau Cancer Institute.
 
-### What I work with
-- **Data Analysis & Bioinformatics (4+ years):** Reproducible analysis pipelines in R, Python, and Linux/Unix; multi-omic data integration; workflow automation (Snakemake, Nextflow).
-- **Statistics (5+ years):** Hypothesis testing, PCA, clustering, correlation, survival analysis, data visualization (ggplot2, seaborn, matplotlib), Bayesian analysis.
+I'm also the first author of a [review article on the roles of ING4 and ING5 in cancer and development](https://doi.org/10.3389/fcell.2026.1850852), published in Frontiers in Cell and Developmental Biology (2026).
 
-If you're working on bioinformatics- or data science-related projects and would like to collaborate, please do not hesitate to connect with me through LinkedIn or email. 
+### What you'll find here
 
-🔗 [LinkedIn](https://www.linkedin.com/in/sergey-dadoyan-msc/)
-✉️ serg.dado98@gmail.com
+I use publicly available biological and clinical datasets to explore research questions in cancer biology, immunology and human disease.
+
+My projects focus on statistical analysis, data visualization and biological interpretation. I primarily work with R and Python, using AI-assisted programming to help develop and troubleshoot analysis scripts.
+
+### Selected projects
+
+- [Ulcerative Colitis and Single-Cell Gene Expression](https://github.com/sda98/scRNA-seq-ulcerative-colitis)  
+  Investigating how inflammation affects the composition and gene expression of cells lining the colon.
+
+- [Macrophage Gene Expression](https://github.com/sda98/Bulk-RNA-seq-macrophages)  
+  Exploring how human immune cells respond to inflammatory signals.
+
+### Research interests
+
+Cancer biology • Gene regulation • Immunology • Bioinformatics • Biostatistics • Science communication
+
+I'm open to research collaborations and professional opportunities across Canada.
+
+🔗 [LinkedIn](https://www.linkedin.com/in/sergey-dadoyan-msc/) | ✉️ [Email](mailto:serg.dado98@gmail.com)
