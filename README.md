@@ -8,7 +8,7 @@ I'm also the first author of a [review article on the roles of ING4 and ING5 in 
 
 ## What you'll find here
 
-I explore research questions in cancer biology and immunologyse using publicly available biological and clinical datasets.
+I explore research questions in cancer biology and immunology using publicly available biological and clinical datasets.
 
 My projects combine statistical analysis and data visualization in R and Python, with an emphasis on interpreting the biological significance of the results.
 
