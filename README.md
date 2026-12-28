@@ -21,5 +21,5 @@ My projects combine statistical analysis and data visualization in R and Python,
 
 I'm open to research collaborations and professional opportunities across Canada.
 
-🔗 [LinkedIn](https://www.linkedin.com/in/sergey-dadoyan-msc/) | ✉️ [Email](mailto:serg.dado98@gmail.com) ([serg.dado98@gmail.com](mailto:serg.dado98@gmail.com))
+🔗 [LinkedIn](https://www.linkedin.com/in/sergey-dadoyan-msc/) | ✉️ [Email](mailto:sergey.dadoyan@ucalgary.ca) ([sergey.dadoyan@ucalgary.ca](mailto:serg.dado98@gmail.com))
 
