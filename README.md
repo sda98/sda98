@@ -19,10 +19,6 @@ My projects combine statistical analysis and data visualization in R and Python,
 - [**Ulcerative Colitis and Single-Cell Gene Expression**](https://github.com/sda98/scRNA-seq-ulcerative-colitis)  
   Investigating how the cells lining the colon differ between healthy individuals and patients with ulcerative colitis.
 
-### Research interests
-
-Cancer biology • Gene regulation • Immunology • Bioinformatics • Science communication
-
 I'm open to research collaborations and professional opportunities across Canada.
 
 🔗 [LinkedIn](https://www.linkedin.com/in/sergey-dadoyan-msc/) | ✉️ [Email](mailto:serg.dado98@gmail.com) ([serg.dado98@gmail.com](mailto:serg.dado98@gmail.com))
