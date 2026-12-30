@@ -16,8 +16,6 @@ My projects combine statistical analysis and data visualization in R and Python,
 
 - [**Macrophage Gene Expression**](https://github.com/sda98/Bulk-RNA-seq-macrophages)  
   Exploring how human immune cells respond to inflammatory signals.
-- [**Ulcerative Colitis and Single-Cell Gene Expression**](https://github.com/sda98/scRNA-seq-ulcerative-colitis)  
-  Investigating how the cells lining the colon differ between healthy individuals and patients with ulcerative colitis.
 
 I'm open to research collaborations and professional opportunities across Canada.
 
