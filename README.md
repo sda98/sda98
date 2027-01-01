@@ -8,11 +8,9 @@ For my master's research, I studied how the loss of a gene called *ING5* affects
 
 ## Featured project
 
-### [Did immune cells from three donors respond the same way?](https://github.com/sda98/Bulk-RNA-seq-macrophages)
+### [How human immune cells respond to inflammatory signals](https://github.com/sda98/Bulk-RNA-seq-macrophages)
 
-I used R to reanalyze a published study of macrophages, a type of immune cell. Researchers exposed cells from three donors to the same inflammatory signals.
-
-One gene stood out. When I analyzed all three donors together, its activity appeared to increase. When I checked each donor separately, I saw an increase in cells from two donors and a decrease in cells from the third.
+I reanalyzed publicly available data from a study of macrophages, a type of immune cell. Using R, I compared gene activity in stimulated and unstimulated cells and examined how consistently the same changes occurred across three donors.
 
 ---
 
