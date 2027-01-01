@@ -8,7 +8,7 @@ For my master's research, I studied how the loss of a gene called *ING5* affects
 
 ## Featured project
 
-### [How human immune cells respond to inflammatory signals](https://github.com/sda98/Bulk-RNA-seq-macrophages)
+### [How human immune cells respond to inflammatory signals](https://github.com/sda98/Macrophage-Gene-Expression)
 
 I reanalyzed publicly available data from a study of macrophages, a type of immune cell. Using R, I compared gene activity in stimulated and unstimulated cells and examined how consistently the same changes occurred across three donors.
 
